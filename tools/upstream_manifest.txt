@@ -9,6 +9,8 @@ docs/devices/coop-cotv-0001.md
 docs/devices/dangbei-dbboxh3.md
 docs/devices/dangbei-dbox02.md
 docs/devices/durabrand-durat32isdb.md
+docs/devices/epson-ef21-settings-key.md
+docs/devices/ffalcon-75r69b-ultra.md
 docs/devices/fpd-cg50-c3.md
 docs/devices/haam-r4-inputs.png
 docs/devices/haam-r4.md
@@ -34,6 +36,7 @@ docs/devices/impex-evoq-2k.md
 docs/devices/insignia-ns-50f301na24.md
 docs/devices/insignia-ns55f301na22-aftdct31.md
 docs/devices/jmgo-g9s.md
+docs/devices/jmgo-n1-air-k631cn.md
 docs/devices/jmgo-n5s-pro.md
 docs/devices/kenwood-k32m15g6.md
 docs/devices/kodak-path-7xpro.md
@@ -50,6 +53,8 @@ docs/devices/philips-50puf7099-t3.md
 docs/devices/philips-50puh8215-96.md
 docs/devices/philips-55puk7100.md
 docs/devices/philips-55pus6432.md
+docs/devices/philips-55pus6551.md
+docs/devices/philips-65oled856.md
 docs/devices/philips-65pug7406-78.md
 docs/devices/philips-r8g.md
 docs/devices/pixpaq-gold-ray-mastered.md
@@ -66,6 +71,8 @@ docs/devices/sharp-32fi4ea.md
 docs/devices/sharp-aquos-4t-c70cn1.md
 docs/devices/skyworth-7t634-p3h.md
 docs/devices/skyworth-7t861-a23.md
+docs/devices/skyworth-7t864-h5d.md
+docs/devices/skyworth-8n05-q30.md
 docs/devices/skyworth-8r40-k5c.md
 docs/devices/skyworth-9r52-g6.md
 docs/devices/skyworth-hp4416-tvplus.md
@@ -89,6 +96,7 @@ docs/devices/tcl-55p635.md
 docs/devices/tcl-55p71b-g09-key-repeat.md
 docs/devices/tcl-55p71b-pro-g09.md
 docs/devices/tcl-55s450g.md
+docs/devices/tcl-65p735-br-lf1v620.md
 docs/devices/tcl-75c63b-home.png
 docs/devices/tcl-75c63b.md
 docs/devices/tcl-75qm751g-qm7.md
@@ -106,6 +114,7 @@ docs/devices/toshiba-shandao-android11.md
 docs/devices/tuvio-tm55ufbcv5.md
 docs/devices/tuvio-tq55ufgsv1.md
 docs/devices/tvision-hub.md
+docs/devices/vidda-vl7r-pro.md
 docs/devices/vu-smarttv-4k-ffm-remote-keys.md
 docs/devices/waipu-tv-box.md
 docs/devices/waipu-tv-stick.md
@@ -134,6 +143,7 @@ docs/devices/xiaomi-mitv-axfr1.md
 docs/devices/xiaomi-mitv-axfu0.md
 docs/devices/xiaomi-mitv-axs00.md
 docs/devices/xiaomi-mitv-axso1-mi-button.md
+docs/devices/xiaomi-mitv-mffu1.md
 docs/devices/xiaomi-mitv-mftr0-debloat-home.md
 docs/devices/xiaomi-mitv-mftr0-freeguy.txt
 docs/devices/xiaomi-mitv-mftr0-hyperos3.md
@@ -186,6 +196,7 @@ examples/amazon-fire-tv-afttiff43/debloat.txt
 examples/amazon-fire-tv-afttiff43/tv.json
 examples/amazon-fire-tv-stick-2020/debloat.txt
 examples/amazon-fire-tv-stick-2020/tv.json
+examples/amazon-fire-tv-stick-4k-2018/README.md
 examples/amazon-fire-tv-stick-4k-2018/debloat.txt
 examples/amazon-fire-tv-stick-4k-2018/tv.json
 examples/amazon-fire-tv-stick-4k-2023/debloat.txt
@@ -222,6 +233,8 @@ examples/artel-cvte-mt5863/debloat.txt
 examples/artel-cvte-mt5863/tv.json
 examples/asus-m1g/debloat.txt
 examples/asus-m1g/tv.json
+examples/aurzen-boom-air/debloat.txt
+examples/aurzen-boom-air/tv.json
 examples/beko-b43b880b/debloat.txt
 examples/beko-b43b880b/tv.json
 examples/bell-fibe-tv-vip7802/README.md
@@ -245,6 +258,11 @@ examples/benq-qs02/tv.json
 examples/bgh-smart-tv-android14/README.md
 examples/bgh-smart-tv-android14/debloat.txt
 examples/bgh-smart-tv-android14/tv.json
+examples/btv-b11/README.md
+examples/btv-b11/debloat.txt
+examples/btv-b11/tv.json
+examples/btv-b13/debloat.txt
+examples/btv-b13/tv.json
 examples/byintek-t5-max/debloat.txt
 examples/byintek-t5-max/tv.json
 examples/byintek-u4/README.md
@@ -271,6 +289,11 @@ examples/chiq-ai-pont/tv.json
 examples/chiq-gtvu65/README.md
 examples/chiq-gtvu65/debloat.txt
 examples/chiq-gtvu65/tv.json
+examples/chiq-m75q10s/README.md
+examples/chiq-m75q10s/debloat.txt
+examples/chiq-m75q10s/tv.json
+examples/chiq-u43qm8v/debloat.txt
+examples/chiq-u43qm8v/tv.json
 examples/compac-atv-r2/debloat.txt
 examples/compac-atv-r2/tv.json
 examples/continental-edison-celed50sav222b6/debloat.txt
@@ -300,8 +323,14 @@ examples/eko-2k-google-tv-tennoji/debloat.txt
 examples/eko-2k-google-tv-tennoji/tv.json
 examples/eko-4k-bangbae/debloat.txt
 examples/eko-4k-bangbae/tv.json
+examples/element-e450ad65g/debloat.txt
+examples/element-e450ad65g/tv.json
 examples/engy-ai-pont/debloat.txt
 examples/engy-ai-pont/tv.json
+examples/epson-ef21/README.md
+examples/epson-ef21/config.json
+examples/epson-ef21/debloat.txt
+examples/epson-ef21/tv.json
 examples/epson-ls800/README.md
 examples/epson-ls800/config.json
 examples/epson-ls800/debloat.txt
@@ -329,6 +358,8 @@ examples/freebox-player-pop/debloat.txt
 examples/freebox-player-pop/tv.json
 examples/gadnic-proj100w/debloat.txt
 examples/gadnic-proj100w/tv.json
+examples/glofiish-ix40/debloat.txt
+examples/glofiish-ix40/tv.json
 examples/google-chromecast-gtv-4k/README.md
 examples/google-chromecast-gtv-4k/debloat-keep-cast.txt
 examples/google-chromecast-gtv-4k/debloat.txt
@@ -363,6 +394,8 @@ examples/haier-hra962x2/README.md
 examples/haier-hra962x2/config.json
 examples/haier-hra962x2/debloat.txt
 examples/haier-hra962x2/tv.json
+examples/haier-l55f5/debloat.txt
+examples/haier-l55f5/tv.json
 examples/haier-matrixtv-be/README.md
 examples/haier-matrixtv-be/config.json
 examples/haier-matrixtv-be/debloat.txt
@@ -373,6 +406,7 @@ examples/haier-matrixtv-de/debloat.txt
 examples/haier-matrixtv-de/tv.json
 examples/hikeen-smart-rtd285o/README.md
 examples/hikeen-smart-rtd285o/config.json
+examples/hikeen-smart-rtd285o/debloat-jvc-lt-58n785.txt
 examples/hikeen-smart-rtd285o/debloat.txt
 examples/hikeen-smart-rtd285o/tv.json
 examples/hisense-65d62qh/README.md
@@ -383,6 +417,9 @@ examples/hisense-65e5h/README.md
 examples/hisense-65e5h/debloat-85u7g-pro.txt
 examples/hisense-65e5h/debloat.txt
 examples/hisense-65e5h/tv.json
+examples/hisense-65u8h/README.md
+examples/hisense-65u8h/debloat.txt
+examples/hisense-65u8h/tv.json
 examples/hisense-85e7q/README.md
 examples/hisense-85e7q/debloat.txt
 examples/hisense-85e7q/tv.json
@@ -393,6 +430,7 @@ examples/hisense-e5q-pro/README.md
 examples/hisense-e5q-pro/config.json
 examples/hisense-e5q-pro/debloat.txt
 examples/hisense-e5q-pro/tv.json
+examples/hisense-fire-tv-55qd6qf/debloat-43qd65qfc.txt
 examples/hisense-fire-tv-55qd6qf/debloat.txt
 examples/hisense-fire-tv-55qd6qf/tv.json
 examples/hisense-fire-tv-aftcibfbd1/debloat.txt
@@ -419,10 +457,15 @@ examples/hisense-u7-wutaishan/README.md
 examples/hisense-u7-wutaishan/config.json
 examples/hisense-u7-wutaishan/debloat.txt
 examples/hisense-u7-wutaishan/tv.json
+examples/hisense-u75-hengshan-android14/README.md
+examples/hisense-u75-hengshan-android14/config.json
+examples/hisense-u75-hengshan-android14/debloat.txt
+examples/hisense-u75-hengshan-android14/tv.json
 examples/hisense-u75-hengshan/README.md
 examples/hisense-u75-hengshan/config.json
 examples/hisense-u75-hengshan/debloat-65u7esg.txt
 examples/hisense-u75-hengshan/debloat-65u86lua.txt
+examples/hisense-u75-hengshan/debloat-75u75lua.txt
 examples/hisense-u75-hengshan/debloat.txt
 examples/hisense-u75-hengshan/tv.json
 examples/hitachi-65qledsm20/debloat.txt
@@ -526,6 +569,9 @@ examples/master-g-mga3200/debloat.txt
 examples/master-g-mga3200/tv.json
 examples/mecool-km2-plus/debloat.txt
 examples/mecool-km2-plus/tv.json
+examples/mediatek-m7332/README.md
+examples/mediatek-m7332/debloat.txt
+examples/mediatek-m7332/tv.json
 examples/metz-43mub8000/config.json
 examples/metz-43mub8000/debloat.txt
 examples/metz-43mub8000/tv.json
@@ -539,6 +585,9 @@ examples/motorola-swtv-24ae-fhd/debloat.txt
 examples/motorola-swtv-24ae-fhd/tv.json
 examples/mtc-uk-2k-android-tv/debloat.txt
 examples/mtc-uk-2k-android-tv/tv.json
+examples/next-nek7/README.md
+examples/next-nek7/debloat.txt
+examples/next-nek7/tv.json
 examples/next-start-pro-4k/README.md
 examples/next-start-pro-4k/debloat.txt
 examples/next-start-pro-4k/tv.json
@@ -660,6 +709,8 @@ examples/philips-65oled807/debloat.txt
 examples/philips-65oled807/tv.json
 examples/philips-65oled907/debloat.txt
 examples/philips-65oled907/tv.json
+examples/philips-65oled908/debloat.txt
+examples/philips-65oled908/tv.json
 examples/philips-65pml9506/debloat.txt
 examples/philips-65pml9506/tv.json
 examples/philips-65pqt8169/README.md
@@ -720,6 +771,8 @@ examples/redmi-mitv-mftp0/tv.json
 examples/redmi-mitv-mooq3/config.json
 examples/redmi-mitv-mooq3/debloat.txt
 examples/redmi-mitv-mooq3/tv.json
+examples/rockchip-u1-max/debloat.txt
+examples/rockchip-u1-max/tv.json
 examples/rocktek-g2/debloat.txt
 examples/rocktek-g2/tv.json
 examples/rocktek-gb1/README.md
@@ -763,6 +816,9 @@ examples/sharp-2k-eu/debloat.txt
 examples/sharp-2k-eu/tv.json
 examples/sharp-2t-c32gh3000i/debloat.txt
 examples/sharp-2t-c32gh3000i/tv.json
+examples/sharp-2t-c43gh3000x/README.md
+examples/sharp-2t-c43gh3000x/debloat.txt
+examples/sharp-2t-c43gh3000x/tv.json
 examples/sharp-32gf3265e/README.md
 examples/sharp-32gf3265e/config.json
 examples/sharp-32gf3265e/debloat.txt
@@ -805,6 +861,8 @@ examples/skyworth-7t861-a23/README.md
 examples/skyworth-7t861-a23/config.json
 examples/skyworth-7t861-a23/debloat.txt
 examples/skyworth-7t861-a23/tv.json
+examples/skyworth-7t864-h5d/debloat.txt
+examples/skyworth-7t864-h5d/tv.json
 examples/skyworth-8r40-k5c/debloat.txt
 examples/skyworth-8r40-k5c/tv.json
 examples/skyworth-sw-22hk-nf/debloat.txt
@@ -826,6 +884,7 @@ examples/skyworth-swtv-24na-4k-nf/debloat.txt
 examples/skyworth-swtv-24na-4k-nf/tv.json
 examples/skyworth-xiaopai-p3/debloat.txt
 examples/skyworth-xiaopai-p3/tv.json
+examples/smarttech-apollo-premium-4k/debloat-launcher.txt
 examples/smarttech-apollo-premium-4k/debloat.txt
 examples/smarttech-apollo-premium-4k/tv.json
 examples/sony-bravia-4k-gb-us/debloat.txt
@@ -841,6 +900,7 @@ examples/sony-bravia-4k-vh1/debloat.txt
 examples/sony-bravia-4k-vh1/tv.json
 examples/sony-bravia-4k-vh2/debloat.txt
 examples/sony-bravia-4k-vh2/tv.json
+examples/sony-bravia-4k-vh21-eu/debloat-xr-77a80k.txt
 examples/sony-bravia-4k-vh21-eu/debloat.txt
 examples/sony-bravia-4k-vh21-eu/tv.json
 examples/sony-bravia-4k-vh21-sa/debloat.txt
@@ -859,6 +919,7 @@ examples/sony-bravia-9-ii/tv.json
 examples/sony-bravia-ae1/config.json
 examples/sony-bravia-ae1/debloat.txt
 examples/sony-bravia-ae1/tv.json
+examples/sony-bravia-ae2/debloat-k55xr50-eu.txt
 examples/sony-bravia-ae2/debloat.txt
 examples/sony-bravia-ae2/tv.json
 examples/sony-bravia-bf1/debloat.txt
@@ -891,6 +952,9 @@ examples/sony-kd-55x7500-cn/debloat.txt
 examples/sony-kd-55x7500-cn/tv.json
 examples/sony-kd-55x8000c/debloat.txt
 examples/sony-kd-55x8000c/tv.json
+examples/sony-kd-55x80j/README.md
+examples/sony-kd-55x80j/debloat.txt
+examples/sony-kd-55x80j/tv.json
 examples/sony-kd-55x8509c/debloat.txt
 examples/sony-kd-55x8509c/tv.json
 examples/sony-kd-55x85j/debloat.txt
@@ -911,6 +975,8 @@ examples/sony-kd-65x82l/debloat.txt
 examples/sony-kd-65x82l/tv.json
 examples/sony-kd-65x9300d/debloat.txt
 examples/sony-kd-65x9300d/tv.json
+examples/sony-kdl-43w800d/debloat.txt
+examples/sony-kdl-43w800d/tv.json
 examples/sony-kdl-43w950d/README.md
 examples/sony-kdl-43w950d/config.json
 examples/sony-kdl-43w950d/debloat.txt
@@ -991,7 +1057,6 @@ examples/tcl-43c645/tv.json
 examples/tcl-43ep660/debloat.txt
 examples/tcl-43ep660/tv.json
 examples/tcl-43p615/debloat.txt
-examples/tcl-43p615/home.jpg
 examples/tcl-43p615/tv.json
 examples/tcl-43p725/debloat.txt
 examples/tcl-43p725/tv.json
@@ -1006,6 +1071,8 @@ examples/tcl-50c725k/debloat.txt
 examples/tcl-50c725k/tv.json
 examples/tcl-50dp660/debloat.txt
 examples/tcl-50dp660/tv.json
+examples/tcl-50ep660/debloat.txt
+examples/tcl-50ep660/tv.json
 examples/tcl-50ep680/debloat.txt
 examples/tcl-50ep680/tv.json
 examples/tcl-50j7000a/debloat.txt
@@ -1096,6 +1163,8 @@ examples/tcl-65p615/debloat.txt
 examples/tcl-65p615/tv.json
 examples/tcl-65q550g/debloat.txt
 examples/tcl-65q550g/tv.json
+examples/tcl-65q6-cn/debloat.txt
+examples/tcl-65q6-cn/tv.json
 examples/tcl-65q650g/debloat.txt
 examples/tcl-65q650g/tv.json
 examples/tcl-65qm8l-google-tv/README.md
@@ -1134,6 +1203,8 @@ examples/tcl-beyondtv4-uk/debloat.txt
 examples/tcl-beyondtv4-uk/tv.json
 examples/tcl-c635/debloat.txt
 examples/tcl-c635/tv.json
+examples/tcl-c755-google-tv/README.md
+examples/tcl-c755-google-tv/debloat-55c805.txt
 examples/tcl-c755-google-tv/debloat.txt
 examples/tcl-c755-google-tv/tv.json
 examples/tcl-c845x2-google-tv/README.md
@@ -1163,6 +1234,9 @@ examples/tcl-g08-au-android12/README.md
 examples/tcl-g08-au-android12/config.json
 examples/tcl-g08-au-android12/debloat.txt
 examples/tcl-g08-au-android12/tv.json
+examples/tcl-g08-au-android14/README.md
+examples/tcl-g08-au-android14/debloat.txt
+examples/tcl-g08-au-android14/tv.json
 examples/tcl-g08-eu-android12/README.md
 examples/tcl-g08-eu-android12/debloat.txt
 examples/tcl-g08-eu-android12/tv.json
@@ -1171,6 +1245,7 @@ examples/tcl-g08-us-google-tv/debloat.txt
 examples/tcl-g08-us-google-tv/tv.json
 examples/tcl-g09-google-tv/README.md
 examples/tcl-g09-google-tv/config.json
+examples/tcl-g09-google-tv/debloat-50p7k.txt
 examples/tcl-g09-google-tv/debloat.txt
 examples/tcl-g09-google-tv/tv.json
 examples/tcl-g10-google-tv/config.json
@@ -1211,6 +1286,9 @@ examples/thomson-32he5800/tv.json
 examples/thomson-43rt1055/config.json
 examples/thomson-43rt1055/debloat.txt
 examples/thomson-43rt1055/tv.json
+examples/thomson-atv-r1/config.json
+examples/thomson-atv-r1/debloat.txt
+examples/thomson-atv-r1/tv.json
 examples/thomson-sppl-4k-sw6h/config.json
 examples/thomson-sppl-4k-sw6h/debloat.txt
 examples/thomson-sppl-4k-sw6h/tv.json
@@ -1234,6 +1312,7 @@ examples/toshiba-43v35kp/tv.json
 examples/toshiba-55m550lp/README.md
 examples/toshiba-55m550lp/debloat.txt
 examples/toshiba-55m550lp/tv.json
+examples/toshiba-65ua2363dg/README.md
 examples/toshiba-65ua2363dg/debloat.txt
 examples/toshiba-65ua2363dg/tv.json
 examples/toshiba-cosmos-android-tv/debloat.txt
@@ -1260,6 +1339,9 @@ examples/vidda-c1s-mt9669/debloat.txt
 examples/vidda-c1s-mt9669/tv.json
 examples/vidda-mt9653/debloat.txt
 examples/vidda-mt9653/tv.json
+examples/vidda-vl7r-pro/README.md
+examples/vidda-vl7r-pro/debloat.txt
+examples/vidda-vl7r-pro/tv.json
 examples/visio-32/README.md
 examples/visio-32/debloat.txt
 examples/visio-32/tv.json
@@ -1269,6 +1351,13 @@ examples/vityas-hitv-50-m7332/README.md
 examples/vityas-hitv-50-m7332/config.json
 examples/vityas-hitv-50-m7332/debloat.txt
 examples/vityas-hitv-50-m7332/tv.json
+examples/vivensis-vx-smart/README.md
+examples/vivensis-vx-smart/config.json
+examples/vivensis-vx-smart/debloat.txt
+examples/vivensis-vx-smart/tv.json
+examples/vstv-mt9255t/README.md
+examples/vstv-mt9255t/debloat.txt
+examples/vstv-mt9255t/tv.json
 examples/vu-4k-lushan/debloat.txt
 examples/vu-4k-lushan/tv.json
 examples/vu-premium-fhd-43-hamamatsucho/debloat.txt
@@ -1304,6 +1393,10 @@ examples/xgimi-vibe-one/README.md
 examples/xgimi-vibe-one/config.json
 examples/xgimi-vibe-one/debloat.txt
 examples/xgimi-vibe-one/tv.json
+examples/xgimi-z9x-china/README.md
+examples/xgimi-z9x-china/config.json
+examples/xgimi-z9x-china/debloat.txt
+examples/xgimi-z9x-china/tv.json
 examples/xiaomi-f2-fire-tv-aftma2857f/README.md
 examples/xiaomi-f2-fire-tv-aftma2857f/debloat.txt
 examples/xiaomi-f2-fire-tv-aftma2857f/tv.json
@@ -1348,6 +1441,9 @@ examples/xiaomi-mitv-astp0/tv.json
 examples/xiaomi-mitv-astp1/config.json
 examples/xiaomi-mitv-astp1/debloat.txt
 examples/xiaomi-mitv-astp1/tv.json
+examples/xiaomi-mitv-astr0/README.md
+examples/xiaomi-mitv-astr0/config.json
+examples/xiaomi-mitv-astr0/debloat-50-2025.txt
 examples/xiaomi-mitv-astr0/debloat.txt
 examples/xiaomi-mitv-astr0/tv.json
 examples/xiaomi-mitv-axfr0/debloat.txt
@@ -1370,6 +1466,7 @@ examples/xiaomi-mitv-axso2-android11/tv.json
 examples/xiaomi-mitv-axso2/README.md
 examples/xiaomi-mitv-axso2/debloat.txt
 examples/xiaomi-mitv-axso2/tv.json
+examples/xiaomi-mitv-ayfr0/debloat-android11.txt
 examples/xiaomi-mitv-ayfr0/debloat.txt
 examples/xiaomi-mitv-ayfr0/tv.json
 examples/xiaomi-mitv-mffu0/debloat.txt

@@ -167,10 +167,24 @@
   },
   {
    "config": {
+    "live_tv_package": "com.vivensis.launcher"
+   },
+   "needs": "com.vivensis.launcher",
+   "tvs": 1
+  },
+  {
+   "config": {
     "live_tv_package": "com.vt.tv.tvcenter"
    },
    "needs": "com.vt.tv.tvcenter",
-   "tvs": 2
+   "tvs": 3
+  },
+  {
+   "config": {
+    "live_tv_package": "com.xiaomi.mitv.tvplayer"
+   },
+   "needs": "com.xiaomi.mitv.tvplayer",
+   "tvs": 1
   },
   {
    "config": {
@@ -403,6 +417,25 @@
    ],
    "config": {
     "hidden_apps": [
+     "com.sdmc.implayer"
+    ]
+   },
+   "id": "epson-ef21",
+   "tokens": [
+    "ef-21",
+    "ef21",
+    "hb35",
+    "himalaya",
+    "m7332",
+    "sdmc"
+   ]
+  },
+  {
+   "brand": [
+    "epson"
+   ],
+   "config": {
+    "hidden_apps": [
      "com.droidlogic.android.tv",
      "com.droidlogic.updater"
     ]
@@ -607,7 +640,35 @@
    "tokens": [
     "65u7esg",
     "65u86lua",
+    "75u75lua",
     "75u75n",
+    "hengshan",
+    "u75"
+   ]
+  },
+  {
+   "brand": [
+    "hisense"
+   ],
+   "config": {
+    "app_keys": [
+     "KEYCODE_GUIDE:screensaver",
+     "KEYCODE_TV:screensaver"
+    ],
+    "hidden_apps": [
+     "com.vt.tv.tvcenter",
+     "com.google.android.youtube.tv"
+    ],
+    "key_filter": true,
+    "live_tv_package": "com.vt.tv.tvcenter",
+    "power_on_home": true,
+    "reduced_motion": true,
+    "stock_home_redirect": "com.google.android.apps.tv.launcherx"
+   },
+   "id": "hisense-u75-hengshan-android14",
+   "tokens": [
+    "65u75k",
+    "android14",
     "hengshan",
     "u75"
    ]
@@ -1883,6 +1944,7 @@
    "id": "tcl-65qm8l-google-tv",
    "tokens": [
     "65qm8l",
+    "75qm8l",
     "g17",
     "g17_4k_us",
     "tcl9655"
@@ -1996,14 +2058,17 @@
    },
    "id": "tcl-g03-google-tv",
    "tokens": [
+    "43p735",
     "43p739",
     "50c641",
     "50s546",
     "65s45g",
+    "asia-pacific",
     "beyondtv4",
     "g03",
     "g03_4k_gb",
     "g03_4k_us",
+    "indonesia",
     "lf1v652",
     "lf1v813",
     "r51mt05",
@@ -2080,6 +2145,8 @@
    },
    "id": "tcl-g09-google-tv",
    "tokens": [
+    "50p7k",
+    "as23",
     "g09",
     "g09_4k_gb",
     "t5m"
@@ -2233,6 +2300,23 @@
    ],
    "config": {
     "hidden_apps": [
+     "com.rtk.engmenu",
+     "com.apps.factory.ui",
+     "com.realtek.factorytools"
+    ]
+   },
+   "id": "thomson-atv-r1",
+   "tokens": [
+    "atv",
+    "scbc"
+   ]
+  },
+  {
+   "brand": [
+    "thomson"
+   ],
+   "config": {
+    "hidden_apps": [
      "com.smartdevice.livetv"
     ],
     "live_tv_package": "com.smartdevice.livetv",
@@ -2332,6 +2416,21 @@
     "mt9669",
     "projectors",
     "vidaa_tv"
+   ]
+  },
+  {
+   "brand": [
+    "vivensis"
+   ],
+   "config": {
+    "live_tv_action": "android.intent.action.VIEW",
+    "live_tv_package": "com.vivensis.launcher",
+    "stock_home_redirect": "com.vivensis.launcher"
+   },
+   "id": "vivensis-vx-smart",
+   "tokens": [
+    "`hyr2b-vivensis`",
+    "skyworthdigital"
    ]
   },
   {
@@ -2471,6 +2570,31 @@
   },
   {
    "brand": [
+    "xgimi"
+   ],
+   "config": {
+    "hidden_apps": [
+     "com.xgimi.home",
+     "com.xgimi.bootwizard",
+     "com.xgimi.minitvfactory",
+     "mediatek.factorymenu.ui",
+     "com.xgimi.xhplayer",
+     "com.xgimi.gimiplayer"
+    ],
+    "input_action": "com.xgimi.action.hdmiPlayer",
+    "key_filter": true,
+    "stock_home_redirect": "com.xgimi.home"
+   },
+   "id": "xgimi-z9x-china",
+   "tokens": [
+    "g0074",
+    "product_raptor",
+    "snake_deep",
+    "z9x"
+   ]
+  },
+  {
+   "brand": [
     "xiaomi"
    ],
    "config": {
@@ -2554,6 +2678,34 @@
     "maverick",
     "mitv",
     "mitv-astp1"
+   ]
+  },
+  {
+   "brand": [
+    "xiaomi"
+   ],
+   "config": {
+    "hidden_apps": [
+     "com.xiaomi.mitv.tvplayer"
+    ],
+    "input_action": "com.xiaomi.mitv.tvplayer.EXTSRC_PLAY",
+    "input_sources": [
+     "HW5=23",
+     "HW6=24",
+     "HW1=2"
+    ],
+    "live_tv_package": "com.xiaomi.mitv.tvplayer"
+   },
+   "id": "xiaomi-mitv-astr0",
+   "tokens": [
+    "astr0",
+    "blueplanet",
+    "energy-saving",
+    "mitv",
+    "mitv-astr0",
+    "os3.0.106.0",
+    "os3.0.119.0.ustaatv",
+    "redmi"
    ]
   },
   {
