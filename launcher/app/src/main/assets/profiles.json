@@ -5,7 +5,7 @@
     "live_tv_package": "com.android.tv"
    },
    "needs": "com.android.tv",
-   "tvs": 4
+   "tvs": 5
   },
   {
    "config": {
@@ -163,7 +163,7 @@
     "live_tv_package": "com.tcl.tv"
    },
    "needs": "com.tcl.tv",
-   "tvs": 21
+   "tvs": 22
   },
   {
    "config": {
@@ -472,6 +472,19 @@
   },
   {
    "brand": [
+    "formuler"
+   ],
+   "config": {
+    "stock_home_redirect": "tv.formuler.siptv.leanbacklauncher.real"
+   },
+   "id": "formuler-z10-neo",
+   "tokens": [
+    "neo",
+    "z10"
+   ]
+  },
+  {
+   "brand": [
     "haier"
    ],
    "config": {
@@ -691,6 +704,26 @@
     "l018",
     "luminaos",
     "reports"
+   ]
+  },
+  {
+   "brand": [
+    "jvc"
+   ],
+   "config": {
+    "handle_view_inputs": false,
+    "key_filter": false,
+    "power_on_home": false,
+    "power_on_home_always": false,
+    "stock_home_redirect": "com.google.android.apps.tv.launcherx"
+   },
+   "id": "jvc-4k-isdb-ktc-hongkong",
+   "tokens": [
+    "hongkong",
+    "isdb",
+    "ktc",
+    "ktc_jvc_4k_isdb_22gv1",
+    "m7632"
    ]
   },
   {
@@ -1526,6 +1559,33 @@
     "sony"
    ],
    "config": {
+    "app_keys": [
+     "scan:758:com.netflix.ninja",
+     "scan:569:com.google.android.youtube.tv",
+     "scan:652:com.amazon.amazonvideo.livingroom",
+     "scan:651:com.disney.disneyplus",
+     "scan:204:com.sony.dtv.smartui/.settings.SmartSettingsActivity",
+     "178:inputs"
+    ],
+    "hidden_apps": [
+     "com.android.tv",
+     "com.sony.dtv.ecodashboard"
+    ],
+    "live_tv_package": "com.android.tv"
+   },
+   "id": "sony-bravia-vu31",
+   "tokens": [
+    "bravia",
+    "bravia_vu31_4k",
+    "k-50s20b",
+    "vu31"
+   ]
+  },
+  {
+   "brand": [
+    "sony"
+   ],
+   "config": {
     "live_tv_package": "com.sony.dtv.tvx"
    },
    "id": "sony-kdl-43w950d",
@@ -1681,6 +1741,26 @@
     "rtd2851",
     "rtd288o",
     "v8-r51mt05-lf1v652"
+   ]
+  },
+  {
+   "brand": [
+    "tcl"
+   ],
+   "config": {
+    "hidden_apps": [
+     "com.tcl.tv",
+     "com.tcl.partnercustomizer"
+    ],
+    "live_tv_package": "com.tcl.tv"
+   },
+   "id": "tcl-43s434",
+   "tokens": [
+    "4-series",
+    "43s434",
+    "ap12",
+    "beyondtv",
+    "c02_4k_us"
    ]
   },
   {
@@ -2060,10 +2140,12 @@
    "tokens": [
     "43p735",
     "43p739",
+    "43p755",
     "50c641",
     "50s546",
     "65s45g",
     "asia-pacific",
+    "australian",
     "beyondtv4",
     "g03",
     "g03_4k_gb",
@@ -2171,17 +2253,20 @@
    "id": "tcl-g10-google-tv",
    "tokens": [
     "43p69k",
+    "55c61ks",
     "55c69b",
     "55c6ks",
     "55p6k",
     "55q651g",
     "55q6cs",
     "55qm5k",
+    "au02",
     "g10",
     "g10_4k_gb",
     "g10_4k_gb_nf_32bit",
     "g10_4k_us_nf",
-    "netherlands"
+    "netherlands",
+    "s551g"
    ]
   },
   {
