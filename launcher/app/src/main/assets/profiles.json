@@ -163,7 +163,7 @@
     "live_tv_package": "com.tcl.tv"
    },
    "needs": "com.tcl.tv",
-   "tvs": 22
+   "tvs": 24
   },
   {
    "config": {
@@ -409,6 +409,33 @@
     "h713",
     "h713m_tuna_p3",
     "p30"
+   ]
+  },
+  {
+   "brand": [
+    "dangbei"
+   ],
+   "config": {
+    "app_keys": [
+     "190:io.gh.reisxd.tizentube.cobalt",
+     "265:com.nuvio.tv",
+     "scan:63:be.vrt.vrtnu"
+    ],
+    "app_labels": [
+     "io.gh.reisxd.tizentube.cobalt=YouTube"
+    ],
+    "hidden_apps": [
+     "com.mediatek.wwtv.tvcenter",
+     "com.mediatek.wwtv.mediaplayer"
+    ]
+   },
+   "id": "dangbei-atom",
+   "tokens": [
+    "atom",
+    "dangbei_dbod02",
+    "himalaya",
+    "m7332",
+    "sdmc"
    ]
   },
   {
@@ -1748,6 +1775,38 @@
     "tcl"
    ],
    "config": {
+    "app_keys": [
+     "4065:com.google.android.youtube.tv",
+     "4062:input:com.tcl.tvinput/.TvPassThroughService/HW15",
+     "4099:input:com.tcl.tvinput/.TvPassThroughService/HW15"
+    ],
+    "app_labels": [
+     "com.tcl.tv=HDMI 1"
+    ],
+    "hidden_apps": [
+     "com.tcl.dashboard",
+     "com.tcl.suspension",
+     "com.tcl.magiconnectfree"
+    ],
+    "live_tv_package": "com.tcl.tv",
+    "settings_key_keycodes": [
+     83
+    ]
+   },
+   "id": "tcl-43p7l",
+   "tokens": [
+    "43p7l",
+    "g10",
+    "g10_4k_gb_32bit",
+    "rtd2875p",
+    "slovakia"
+   ]
+  },
+  {
+   "brand": [
+    "tcl"
+   ],
+   "config": {
     "hidden_apps": [
      "com.tcl.tv",
      "com.tcl.partnercustomizer"
@@ -1830,6 +1889,37 @@
    "id": "tcl-55c745",
    "tokens": [
     "55c745",
+    "g08",
+    "g08_4k_gb",
+    "tcl9618"
+   ]
+  },
+  {
+   "brand": [
+    "tcl"
+   ],
+   "config": {
+    "app_keys": [
+     "190:com.google.android.youtube.tv",
+     "4062:com.netflix.ninja"
+    ],
+    "app_labels": [
+     "com.tcl.tv=Live TV"
+    ],
+    "hidden_apps": [
+     "com.tcl.partnercustomizer",
+     "com.tcl.suspension",
+     "com.tcl.gallery"
+    ],
+    "live_tv_package": "com.tcl.tv",
+    "settings_key_keycodes": [
+     83
+    ]
+   },
+   "id": "tcl-55c765",
+   "tokens": [
+    "55c765",
+    "55c765x1",
     "g08",
     "g08_4k_gb",
     "tcl9618"
@@ -2116,6 +2206,7 @@
     "c89b",
     "g08",
     "g08_4k_gb",
+    "itself",
     "local",
     "tcl9618"
    ]
